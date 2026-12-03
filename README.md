@@ -3,9 +3,6 @@
 # AI Studio 🚀
 ### Your AI-Powered Development Workspace
 
-![Status](https://shields.io)
-![Platform](https://shields.io)
-![Built With](https://shields.io)
 
 **Think, Build, Understand.**
 
