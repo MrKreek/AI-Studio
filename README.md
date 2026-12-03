@@ -1,14 +1,13 @@
-<div align="center">
+ <div align="center">
 
 # AI Studio 🚀
 ### Your AI-Powered Development Workspace
 
-
 **Think, Build, Understand.**
 
-*A lightweight Windows desktop application that brings AI assistance and software development into one unified workspace—without taking control away from the developer.*
+A Windows desktop application that brings AI assistance and software development into one unified workspace—without taking control away from the developer.
 
-[⭐ Star to Follow](../../stargazers) • [👀 Watch Releases](../../subscription) • [💬 Join Discussions](../../discussions)
+[⬇️ Download AI Studio](../../releases/latest) · [📋 Release Notes](../../releases) · [🐛 Report an Issue](../../issues)
 
 </div>
 
@@ -16,51 +15,95 @@
 
 ## 👋 About AI Studio
 
-**AI Studio** is an upcoming Windows desktop application built with Electron, React, and TypeScript. It provides a clean, modern environment where you can chat with AI, write and understand code, manage project files, and run terminal commands in one cohesive place.
+**AI Studio** is a Windows desktop application built with Electron, React, and TypeScript. It provides a modern environment where you can chat with AI, write and understand code, manage project files, and execute terminal commands in one cohesive workspace.
 
-### 💡 Design Philosophy
-AI Studio is built around one core principle: **AI should assist the developer, not take control away from them.**
+### 💡 Our Philosophy
 
-Rather than acting as an autonomous agent that silently rewrites your files or executes commands behind your back, AI Studio gives you clear guidance, code suggestions, explanations, and debugging help while keeping **you** in complete control of what gets applied and run.
+AI should assist the developer, not take control away from them.
 
----
+AI Studio is designed around developer control. Instead of silently modifying files or executing commands autonomously, it provides code suggestions, explanations, debugging assistance, and step-by-step guidance.
 
-## ✨ What to Expect at Launch
-
-* **💬 AI Chat Mode:** A conversational assistant for asking questions, brainstorming architecture, learning concepts, and solving tough problems.
-* **👨‍💻 Coding Mode:** A dedicated coding assistant that helps you break down tasks, generate snippets, debug errors, and follow step-by-step implementation guidance.
-* **📝 Integrated Code Editor:** Powered by **Monaco Editor** (the engine behind VS Code) for a fast, familiar editing experience with full syntax highlighting.
-* **📂 Project Explorer:** Open local projects, browse directory trees, create new files, and rename or delete items effortlessly.
-* **📑 Multi-Tab Editing:** Work across multiple files simultaneously and switch tabs without losing your flow.
-* **💻 Integrated Terminal:** A built-in terminal powered by **xterm.js** so you can run builds, scripts, and git commands right inside your workspace.
-* **🛡️ Smart File Management:** Reliable saving, external file change detection, and built-in protection against losing unsaved work.
+**You decide what gets applied and executed.**
 
 ---
 
-## 🛠️ Tech Stack
+## ✨ Features
 
-| Layer | Technology |
-| :--- | :--- |
-| **Desktop Framework** | Electron |
-| **Frontend & UI** | React, TypeScript |
-| **Code Editor** | Monaco Editor |
-| **Terminal Emulator** | xterm.js |
-| **AI Integration** | FreeLLMAPI *(planned)* |
+- **💬 AI Chat Mode:** Ask questions, brainstorm ideas, understand concepts, and solve technical problems with AI.
+- **👨‍💻 Coding Mode:** Get coding assistance, complete code examples, debugging guidance, and step-by-step implementation instructions.
+- **📝 Integrated Code Editor:** Powered by Monaco Editor, providing syntax highlighting and a familiar development experience.
+- **📂 Project Explorer:** Open local projects, browse directories, create files and folders, rename items, and delete them.
+- **📑 Multi-Tab Editing:** Work across multiple files and switch between tabs.
+- **💻 Integrated Terminal:** Execute commands directly inside your workspace using an integrated PowerShell terminal.
+- **🛡️ Smart File Management:** Save files, detect external changes, and protect against accidental loss of unsaved work.
+- **🔐 Secure API Settings:** Store your AI API credentials using Electron's secure storage capabilities.
+- **🌙 Dark Interface:** A modern dark-themed workspace designed for comfortable development.
 
 ---
 
-## 🔔 Stay Updated for Launch
+## 🛠️ Technology Stack
 
-AI Studio is currently in active development. Here is how you can follow our progress and be the first to try `v1.0.0`:
+| Component | Technology |
+|---|---|
+| Desktop Framework | Electron |
+| Frontend | React |
+| Programming Language | TypeScript |
+| Code Editor | Monaco Editor |
+| Terminal | xterm.js |
+| Terminal Backend | node-pty |
+| AI Integration | FreeLLMAPI |
+| Packaging | electron-builder |
 
-1. **⭐ Star this repository** to bookmark the project and show your support.
-2. **👀 Click "Watch" ➔ "Custom" ➔ "Releases"** at the top right of this page to get notified the moment the Windows installer drops.
-3. **💬 Open a Discussion** if you have feature requests, ideas, or questions before launch!
+---
+
+## 📥 Installation
+
+1. Visit the [Latest Releases](../../releases/latest) page.
+2. Download the Windows installer (`.exe`).
+3. Run the installer.
+4. Follow the installation instructions.
+5. Launch AI Studio from your desktop or Start Menu.
+
+### System Requirements
+
+- Windows 10 or Windows 11 (64-bit recommended).
+- Internet connection for AI services.
+- A compatible FreeLLMAPI service running locally at the configured endpoint.
+
+**Important:** AI Studio currently connects to FreeLLMAPI at `http://127.0.0.1:31415/v1`. You must have a compatible local service running for AI features to work. The application installer does not include that service.
+
+---
+
+## 🚀 Project Philosophy
+
+AI Studio is not designed to replace developers.
+
+It is designed to help them:
+
+- Understand unfamiliar code.
+- Build projects more efficiently.
+- Learn new programming concepts.
+- Debug complicated problems.
+- Maintain complete control over their development workflow.
+
+---
+
+## 🐛 Feedback & Support
+
+Found a bug or have an idea?
+
+- [Report a Bug](../../issues)
+- [Request a Feature](../../issues)
+- [Explore Releases](../../releases)
+
+Feedback and contributions are welcome.
 
 ---
 
 <div align="center">
 
 **AI Studio — Think, Build, Understand.**
+
+Built for developers. Designed around control.
 
 </div>
